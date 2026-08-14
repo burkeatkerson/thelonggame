@@ -1,0 +1,103 @@
+---
+title: "The 1% rule, the 50% rule, and every other shortcut, graded"
+dek: "Rules of thumb are screens, not underwriting. What the 1% rule, 50% rule, GRM, and the 70% rule actually test, where each one breaks, and the order to apply them so you never buy a spreadsheet fantasy."
+year: 1
+pillar: mindset
+section: first-principles
+type: deep-dive
+tags: [one-percent-rule, fifty-percent-rule, grm, screening, fundamentals]
+draft: false
+---
+
+**What are the real estate rules of thumb?** They are one-line filters — the 1% rule (monthly rent ≥ 1% of price), the 50% rule (operating expenses ≈ half of rent), gross rent multiplier (price ÷ annual rent), and the [flippers' 70% rule](/articles/70-percent-rule-house-flipping) — that let you sort a hundred listings in an evening without opening a spreadsheet. Used correctly, they are a triage system: they tell you which deals deserve real [underwriting](/articles/how-to-analyze-a-rental-property). Used incorrectly — as a buying criterion — they are how investors end up owning properties that passed a slogan and failed arithmetic.
+
+<KeyTakeaways
+  items={[
+    "Every rule of thumb is a screen. None is a reason to buy. The sequence is: rule of thumb → full underwriting → offer.",
+    "The 1% rule tests price-to-rent, and in most post-2020 markets almost nothing passes it — which tells you about the market, not the deal.",
+    "The 50% rule is the most durable of the set: over a long hold, operating expenses really do consume ~40–50% of gross rent, whatever the listing claims.",
+    "GRM is the fastest cross-market comparison tool and says nothing about expenses — a low-GRM market can still cashflow terribly.",
+    "The rules disagree with each other by design: each tests a different failure mode. A deal that passes all of them is rare and worth your full attention.",
+  ]}
+/>
+
+## The 1% rule: a price-to-rent screen
+
+A property passes if monthly rent is at least 1% of the all-in price — a $180,000 house renting for $1,800. The logic is crude but honest: at that ratio, with normal expenses and normal leverage, the deal roughly breaks even or better on cashflow. Below about 0.7%, no amount of operational skill makes the math work at standard financing.
+
+What beginners miss is that the 1% rule is mostly a *market* screen. Coastal and high-appreciation metros routinely sit at 0.4–0.6% — those markets price [appreciation, not cashflow](/articles/cashflow-vs-appreciation) — while midwest and southern secondary markets still surface 0.8–1.1% deals. If nothing in your market passes, the rule is telling you to either [invest out of state](/articles/out-of-state-real-estate-investing), change strategies, or accept you're buying an appreciation asset and size your reserves accordingly.
+
+<StatGrid
+  stats={[
+    { value: "1%", label: "Rent-to-price that roughly breaks even levered", note: "The screen, not the goal — deals at 1.2%+ deserve immediate underwriting" },
+    { value: "40–50%", label: "What operating expenses really consume long-run", note: "Taxes, insurance, maintenance, capex, vacancy, management — before the mortgage" },
+    { value: "0.4–0.6%", label: "Typical rent-to-price in appreciation markets", note: "Not broken — a different game with different math and bigger reserves" },
+  ]}
+/>
+
+## The 50% rule: the one that keeps being true
+
+Assume operating expenses — taxes, insurance, vacancy, repairs, capital expenditures, management, but not the mortgage — will consume half of gross rent over a long hold. New investors always think it's pessimistic, because in any single quiet year expenses might run 25%. Then year six delivers a roof, an HVAC, a turnover with two months vacant, and a [reassessed tax bill](/articles/property-tax-appeals), and the decade averages back toward half.
+
+<MoneyFlow
+  title="$2,000/mo rental — where the rent actually goes (long-run average)"
+  total={2000}
+  totalLabel="Gross monthly rent"
+  segments={[
+    { label: "Property taxes + insurance", value: 380 },
+    { label: "Maintenance + capex reserve (roof, HVAC, turns)", value: 330 },
+    { label: "Vacancy (one month every ~18 months)", value: 110 },
+    { label: "Management (or your unpaid labor)", value: 180 },
+  ]}
+  remainderLabel="NOI — what's left to pay the mortgage"
+  note="~$1,000 of NOI on $2,000 of rent: the 50% rule, line by line. If a listing's pro forma shows 25% expenses, the seller is quoting a lucky year, deferring maintenance, or valuing your labor at zero."
+/>
+
+The 50% rule's real job is defensive: it makes the seller's pro forma prove itself. Any deal that only works at 30% expenses is a deal that only works until something breaks.
+
+## GRM and the rest of the toolkit
+
+**Gross rent multiplier** — price ÷ gross annual rent — is the 1% rule wearing commercial clothes (a 1% deal is a GRM of ~8.3). Its virtue is speed across markets: GRM 6–8 markets are cashflow country, GRM 15–20 markets are appreciation bets. Its vice is that it ignores expenses entirely — property-tax-heavy Texas and low-tax Tennessee can share a GRM and produce very different [NOI](/articles/cap-rate-explained).
+
+<VersusTable
+  a="What it tests"
+  b="Where it breaks"
+  rows={[
+    { label: "1% rule", a: "Price-to-rent — will this cashflow at normal leverage?", b: "High-tax/high-insurance markets (passes but bleeds); appreciation markets (fails but performs)" },
+    { label: "50% rule", a: "Expense honesty — is the pro forma real?", b: "Very high-rent units (expenses don't scale with rent) and brand-new builds (front-loaded quiet years)" },
+    { label: "GRM", a: "Cross-market price of a rent dollar", b: "Ignores expenses, taxes, and capex entirely — a ranking tool, never a verdict" },
+    { label: "70% rule", a: "Flip margin — max offer vs ARV and rehab", b: "Thin-spread hot markets and heavy rehabs, where it's either too strict or not strict enough" },
+    { label: "DSCR ≥ 1.25", a: "Lender's version: does income cover debt with margin?", b: "Nothing — it's the one rule that's also a real underwriting gate" },
+  ]}
+/>
+
+## The order of operations
+
+<ProcessSteps
+  steps={[
+    { title: "Screen with GRM or the 1% rule", body: "Sort the market in minutes. Anything near or above 1% (or below your market's median GRM) goes in the maybe pile. You are discarding, not selecting." },
+    { title: "Stress with the 50% rule", body: "Take real rent (comps, not listing claims), cut it in half, subtract the actual mortgage payment. Negative? Dead unless there's a value-add story. Positive? It has earned a spreadsheet." },
+    { title: "Underwrite for real", body: "Line-item expenses with actual tax and insurance quotes, honest capex reserves, and stress-tested rents — the full treatment in the deal analyzer. Rules of thumb got the deal to this table; they don't get a vote at it." },
+    { title: "Let the lender's math confirm yours", body: "A DSCR check at stressed assumptions is the professional version of everything above. If your numbers and the lender's disagree, theirs are usually closer." },
+  ]}
+/>
+
+Run the survivors through the [deal analyzer](/tools/deal-analyzer) — it applies the full expense stack the shortcuts approximate.
+
+<Callout>
+The rules of thumb exist because attention is your scarcest resource in Year 1. Their job is to let you say no to ninety-five listings fast enough to say a well-underwritten yes to one. The investors who get burned by the 1% rule aren't the ones who used it — they're the ones who stopped there.
+</Callout>
+
+<FAQ
+  items={[
+    { q: "What is the 1% rule in real estate?", a: "A screening test: a rental passes if monthly rent equals at least 1% of the total purchase price (including upfront repairs) — $1,500 rent on a $150,000 all-in deal. At that ratio a conventionally financed property roughly breaks even or better after real expenses. It's a filter for deciding what to underwrite, not a substitute for underwriting." },
+    { q: "Is the 1% rule still realistic?", a: "In most major metros, no — post-2020 price growth outran rents, and typical rent-to-price ratios sit at 0.5–0.8%. It still works as a relative screen (the best deals in any market are the ones closest to it) and as a market-selection signal: the markets where it passes are the markets where cashflow strategies still function." },
+    { q: "What is the 50% rule for rental property?", a: "Assume operating expenses — taxes, insurance, vacancy, repairs, capital expenditures, and management, but not the mortgage — will average about half of gross rent over a long hold. Take half the rent, subtract your mortgage payment, and what remains is a fast, honest cashflow estimate that pro formas rarely survive." },
+    { q: "What is a good gross rent multiplier (GRM)?", a: "Price divided by gross annual rent; lower is cheaper. Roughly: 6–8 signals a strong cashflow market, 9–12 moderate, 15+ an appreciation market. GRM ignores expenses, so it compares markets and screens listings — pairing it with the 50% rule covers the blind spot." },
+    { q: "Can I buy a property based on the 1% rule alone?", a: "No. The rules of thumb share one purpose: deciding which deals deserve full analysis. A passing deal can still fail on real taxes, insurance, deferred maintenance, or neighborhood trajectory; a failing deal can still win on value-add or appreciation. Screen with the rules, decide with underwriting." },
+  ]}
+/>
+
+---
+
+*The full treatment the survivors get: [how to analyze a rental property](/articles/how-to-analyze-a-rental-property). The flip-side shortcut: [the 70% rule](/articles/70-percent-rule-house-flipping). Why the boring deal that merely passes is the right first one: [your first deal should be boring](/articles/why-your-first-deal-should-be-boring).*
